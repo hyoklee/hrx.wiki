@@ -1,6 +1,6 @@
 # 0
 
-Open S3 service port and test:
+Open S3 service port and test.
 
 # +
 ```
